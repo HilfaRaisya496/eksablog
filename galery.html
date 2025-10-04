@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navigasi">
+        <div>
+            <ul class="menu">
+                <div class="brand">Eksa Blog</div>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container2">
+        <h1 class="text1">Pict Pemanis💌</h1>
+        <div class="galery-grid">
+            <div class="galery-item"><img src="1.jpeg" alt="Foto 1"></div>
+            <div class="galery-item"><img src="34.jpeg" alt="Foto 2"></div>
+            <div class="galery-item"><img src="Bae Suzy.jpeg" alt="Foto 3"></div>
+            <div class="galery-item"><img src="hmm.jpeg" alt="Foto 4"></div>
+            <div class="galery-item"><img src="Kim Yoo Jong.jpeg" alt="Foto 5"></div>
+            <div class="galery-item"><img src="YOUNJUNG.jpeg" alt="Foto 6"></div>
+        </div>
+    </div>
+
+    <!-- Modal Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+        <div id="caption"></div>
+    </div>
+
+    <script>
+        // Ambil elemen
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImg = document.getElementById("lightbox-img");
+        const captionText = document.getElementById("caption");
+        const closeBtn = document.getElementsByClassName("close")[0];
+
+        // Buka gambar saat diklik
+        document.querySelectorAll(".galery-item img").forEach(img => {
+            img.addEventListener("click", function() {
+            lightbox.style.display = "block";
+            lightboxImg.src = this.src;
+            captionText.innerHTML = this.alt;
+            });
+        });
+
+        // Tutup modal saat klik tombol X
+        closeBtn.onclick = function() {
+            lightbox.style.display = "none";
+        }
+
+        // Tutup modal saat klik luar gambar
+        window.onclick = function(event) {
+            if (event.target == lightbox) {
+            lightbox.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>

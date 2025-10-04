@@ -1,0 +1,330 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: rgb(255, 16, 163);
+
+}
+
+
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    padding: 27px 75px 25px;
+    gap: 20px;
+    list-style-type: none;
+    font-size: 20px;
+    background-color: rgb(129, 179, 245);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    background-color: rgb(255, 16, 163);  
+    padding: 10px 18px;         
+    border-radius: 4px;         
+    transition: 0.3s;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 3px 3px rgb(255, 255, 255);
+}
+
+.menu li a:hover {
+    box-shadow: 0 0;
+    transform: translate(3px 3px);
+    transition: all 200ms ease;
+}
+
+.brand {
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    font-weight: bold;
+    margin-right: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    padding: 5px 10px;
+    border: 2px solid rgb(255, 255, 255);
+    box-shadow: 3px 3px rgb(255, 255, 255);
+    background-color: rgb(255, 16, 163);
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.home {
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.judul_diary{
+    text-align: center;
+    font-size: 28px;
+    color: #ff1493;
+    text-shadow: 1px 1px 2px #aaa;
+}
+
+.judul_diary h1 span{
+    color: #444;
+    font-style: italic;
+}
+
+.isi_diary{
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+    margin-top: 15px;
+    text-align: justify;
+    text-indent: 20px;
+}
+
+@media (max-width: 769px) {
+  .menu {
+        align-items: flex;
+        padding: 15px;
+        gap: 10px;
+    }
+    .menu li a {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+   .brand {
+        font-size: 18px;
+        padding: 4px 8px;
+    }
+    .home {
+        width: 95%;
+        padding: 15px;
+    }
+    .judul_diary h1 {
+        font-size: 22px;
+    }
+    .isi_diary {
+        font-size: 14px;
+    }
+}
+
+.tabel-mu {
+  width: 90%;
+  margin: 20px auto;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.tabel-mu h3 {
+  color: #ff1493; /* merah MU */
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.tabel-mu table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.tabel-mu th, .tabel-mu td {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.tabel-mu th {
+  background: #000;   /* hitam MU */
+  color: #fff;
+}
+
+.tabel-mu tr:nth-child(even) {
+  background: #f8d7da; /* merah muda lembut */
+}
+
+.tabel-mu tr:hover {
+  background: #f5b7b1;
+}
+
+@media (max-width: 769px) {
+  .tabel-mu {
+    width: 100%;
+    margin: 10px auto;
+  }
+  .tabel-mu th, .tabel-mu td {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .tabel-mu h3 {
+    font-size: 18px;
+  }
+}
+
+
+/* bagian contact */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.text3{
+    color: rgb(255, 255, 255);
+}
+
+.contact-card {
+  background: rgb(129, 179, 245);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.25);
+}
+
+.foto-profil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px rgb(129, 179, 245);
+  margin-bottom: 15px;
+}
+
+.contact-card h2 {
+  margin: 10px 0 5px;
+  color: white;
+}
+
+.contact-card .title {
+  color: gray;
+  margin-bottom: 15px;
+}
+
+.contact-card p {
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.sosmed a {
+  text-decoration: none;
+  color: navy;
+  font-weight: bold;
+}
+
+.sosmed a:hover {
+  color: rgb(255, 7, 110);
+}
+
+/* Bagian gallery */
+/* Grid Galery */
+.galery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+  padding: 20px;
+  max-width: flex;
+  margin: 20px;
+  background-color: rgb(129, 179, 245);
+  border-radius: 8px;
+  border: 2px solid rgb(255, 255, 255);
+  box-shadow: 3px 3px rgb(255, 255, 255);
+  box-sizing: border-box;
+}
+
+.text1 {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: 50px;
+    margin-top: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-transform: inherit;
+    text-decoration: underline;
+    text-underline-offset: 10px;
+    text-decoration-thickness: 3px;
+    text-decoration-color: rgb(129, 179, 245);
+    font-style: italic;
+}
+
+.galery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgb(129, 179, 245);
+  cursor: pointer;
+}
+
+.galery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s;
+}
+
+.galery-item img:hover {
+  transform: scale(1.1);
+}
+
+@media (max-width: 769px) {
+  .text1 {
+    font-size: 36px;
+    margin: 10px;
+  }
+  .galery-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    padding: 10px;
+  }
+  
+}
+/* Lightbox Modal */
+.lightbox {
+  display: none; 
+  position: fixed; 
+  z-index: 1000; 
+  padding-top: 60px; 
+  left: 0;
+  top: 0;
+  width: 100%; 
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.9);
+}
+
+.lightbox-content {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  max-height: 80%;
+  border-radius: 10px;
+}
+
+#caption {
+  text-align: center;
+  color: #ccc;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.close:hover {
+  color: rgb(255, 16, 163);
+}
+
+
